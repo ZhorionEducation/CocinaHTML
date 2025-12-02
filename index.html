@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="icon" type="image/x-icon" href="favicon.ico">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@10/swiper-bundle.min.css" />
+</head>
+<body>
+    <header>
+        <nav>
+            <a href="index.html">
+                <img src="./img/logo.png" alt="Logo Cocina" class="logo">
+            </a>
+            <ul>
+                <li><a href="index.html"><i class="fas fa-home"></i> Inicio</a></li>
+                <li><a href="recetaColombiana.html"><i class="fas fa-utensils"></i> Receta Colombiana</a></li>
+                <li><a href="recetaMexicana.html"><i class="fas fa-pepper-hot"></i> Receta Mexicana</a></li>
+                <li><a href="recetaEspanola.html"><i class="fas fa-pizza-slice"></i> Receta Española</a></li>
+            </ul>
+        </nav>
+    </header>
+    <div class="swiper mySwiper">
+        <div class="swiper-wrapper">
+            <div class="swiper-slide">
+                <img class="banner" src="./img/banner-1.jpg" alt="Banner 1" loading="lazy">
+                <div class="banner-text">¡Conoce las mejores recetas Hispanas!</div>
+            </div>
+            <div class="swiper-slide">
+                <img class="banner" src="./img/banner-1.png" alt="Banner 2" loading="lazy">
+                <div class="banner-text">¡Conoce las mejores recetas Hispanas!</div>
+            </div>
+            <div class="swiper-slide">
+                <img class="banner" src="./img/banner-2.png" alt="Banner 2" loading="lazy">
+                <div class="banner-text">¡Conoce las mejores recetas Hispanas!</div>
+            </div>
+            <div class="swiper-slide">
+                <img class="banner" src="./img/banner-3.png" alt="Banner 2" loading="lazy">
+                <div class="banner-text">¡Conoce las mejores recetas Hispanas!</div>
+            </div>
+        </div>
+
+        <!-- controles -->
+        <div class="swiper-button-prev" aria-label="Anterior"></div>
+        <div class="swiper-button-next" aria-label="Siguiente"></div>
+        <div class="swiper-pagination"></div>
+    </div>
+    
+    <section class="featured">
+        <iframe width="560" height="315" src="https://www.youtube.com/embed/FXZkvjSf05Y?si=l3nNSjfCpJhJ2xvF" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+
+     <article class="articuloIzquierda">
+        <h1>¡Aprende a cocinar!</h1>
+        <p>Descubre los secretos de la cocina hispana con nuestras recetas fáciles y deliciosas.<br> Ademas de eso, aprende a cocinar con nuestros increibles cheffs de talla mundial.</p>
+        <details>
+            <summary>Conoce más</summary>
+            <p>En nuestra página web, te ofrecemos una variedad de recetas tradicionales de diferentes países hispanohablantes. Desde la sabrosa arepa colombiana hasta la exquisita paella española, cada receta está diseñada para que puedas recrear estos platos en tu propia cocina. Además, encontrarás consejos útiles, videos tutoriales y trucos de cocina para mejorar tus habilidades culinarias. ¡Únete a nuestra comunidad de amantes de la cocina y comienza tu aventura gastronómica hoy mismo!</p>
+        </details>
+        <img src="./img/cheffNino.jpg" alt="niño cheff"  id="cheffNino">
+
+     </article>
+    </section>
+
+    <section class="featured2">
+        <article class="articuloCentro">
+        <h1><i class="fas fa-star"></i>Recetas Destacadas</h1>
+        <p>Explora nuestras recetas destacadas que te llevarán a un viaje culinario por el mundo hispano.</p>
+        <div class="contenedorDestacadas">
+            <img class="destacadas" src="./img/muslitos.jpg"  alt="destacadas">
+            <img class="destacadas" src="./img/ENSALADA.jpg"  alt="destacadas">
+            <img class="destacadas" src="./img/ENSALADA2.jpg"  alt="destacadas">
+        </div>
+     </article>
+        
+    </section>
+
+    <script src="https://cdn.jsdelivr.net/npm/swiper@10/swiper-bundle.min.js"></script>
+    <script>
+        const swiper = new Swiper('.mySwiper', {
+        loop: true,
+        autoplay: { delay: 4000, disableOnInteraction: false },
+        pagination: { el: '.swiper-pagination', clickable: true },
+        navigation: { nextEl: '.swiper-button-next', prevEl: '.swiper-button-prev' },
+        speed: 600,
+        });
+    </script>
+</body>
+</html>
